@@ -1,0 +1,14 @@
+# Local inputs and generated output
+build/
+out/
+originals/
+.runtime/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.docx
+*.pdf
+*.jpg
+*.mp3
+*.zip

@@ -1,0 +1,93 @@
+{
+  "title": "借伞记录 · 阅读样例",
+  "subtitle": "一张记录卡，两道阅读题",
+  "expected_question_ids": ["R1", "R2"],
+  "provenance": {
+    "note": "短文、数值和题目均为本仓库新写的演示材料。下午一栏特意留缺，用来演示残缺材料如何呈现。"
+  },
+  "review_notice": "这是为本项目编写的演示材料。记录卡的下午一栏缺一个数字，第 2 题保留待核。",
+  "sections": [
+    {
+      "id": "R",
+      "kind": "reading",
+      "title": "阅读 · 图书馆的借伞记录",
+      "paragraphs": [
+        {
+          "id": "R-title",
+          "role": "heading",
+          "text": "Umbrellas at the Library",
+          "formatting": {
+            "source_text": "Umbrellas at the Library",
+            "align": "center",
+            "runs": []
+          }
+        },
+        {
+          "id": "R-noon",
+          "text": "The sign records two counts: umbrellas on the rack and umbrellas ready to borrow. At noon there were twelve umbrellas on the rack. Four were drying and could not be borrowed yet.",
+          "translation": "牌子上记录了两个数量，分别是架上的伞和可以借走的伞。中午，架上有十二把伞。其中四把还在晾干，暂时不能借。",
+          "formatting": {
+            "source_text": "The sign records two counts: umbrellas on the rack and umbrellas ready to borrow. At noon there were twelve umbrellas on the rack. Four were drying and could not be borrowed yet.",
+            "runs": [{"start": 65, "end": 80, "underline": true}]
+          }
+        },
+        {
+          "id": "R-afternoon",
+          "text": "At three o’clock the note read, “Ready to borrow: […] umbrellas.”",
+          "translation": "下午三点，记录上写着“可借的伞有 […] 把”。"
+        }
+      ],
+      "questions": [
+        {
+          "id": "R1",
+          "source_number": "1",
+          "stem": "How many umbrellas were ready to borrow at noon?",
+          "stem_zh": "中午有多少把伞可以借？",
+          "options": {
+            "A": "Four.",
+            "B": "Eight.",
+            "C": "Twelve."
+          },
+          "answer": "B",
+          "answer_status": "verified",
+          "answer_source": "根据原创短文的中午记录核对，架上十二把，四把正在晾干。",
+          "analysis": "题干问可借数量。架上十二把伞中有四把正在晾干，所以可以借走八把。",
+          "question_type": "数量判断",
+          "evidence": [
+            {
+              "paragraph_id": "R-noon",
+              "quote": "At noon there were twelve umbrellas on the rack. Four were drying and could not be borrowed yet."
+            }
+          ],
+          "distractors": {
+            "A": "四是正在晾干的伞数。",
+            "C": "十二是架上伞的总数，其中包括正在晾干的四把。"
+          }
+        },
+        {
+          "id": "R2",
+          "source_number": "2",
+          "stem": "How many umbrellas were ready to borrow at three o’clock?",
+          "stem_zh": "下午三点有多少把伞可以借？",
+          "options": {
+            "A": "Six.",
+            "B": "Eight.",
+            "C": "Ten."
+          },
+          "answer": "",
+          "answer_status": "unverified",
+          "answer_source": "演示记录缺少下午三点的数量。",
+          "source_warning": "三点的数字以 […] 标出。现有记录无法确定这一题的答案。",
+          "analysis": "中午的记录只反映当时的状态。下午可能有人借伞或还伞，短文也没有说明晾干了几把，因此无法从中午的数量推出下午的数量。",
+          "question_type": "信息核对",
+          "evidence": [
+            {
+              "paragraph_id": "R-afternoon",
+              "quote": "Ready to borrow: […] umbrellas."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
